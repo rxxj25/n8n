@@ -369,7 +369,7 @@ export class Xero implements INodeType {
 						if (updateFields.type) {
 							body.Type = updateFields.type as string;
 						}
-						if (updateFields.Contact) {
+						if (updateFields.contactId) {
 							body.Contact = { ContactID: updateFields.contactId as string };
 						}
 						if (updateFields.brandingThemeId) {
