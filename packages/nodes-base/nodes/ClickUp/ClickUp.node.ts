@@ -882,14 +882,14 @@ export class ClickUp implements INodeType {
 						const body: IDataObject = {
 							email,
 						};
-						if (additionalFields.canEditTags) {
-							body.can_edit_tags = additionalFields.canEditTags as boolean;
+						if (additionalFields.can_edit_tags !== undefined) {
+							body.can_edit_tags = additionalFields.can_edit_tags as boolean;
 						}
-						if (additionalFields.canSeeTimeSpend) {
-							body.can_see_time_spend = additionalFields.canSeeTimeSpend as boolean;
+						if (additionalFields.can_see_time_spend !== undefined) {
+							body.can_see_time_spend = additionalFields.can_see_time_spend as boolean;
 						}
-						if (additionalFields.canSeeTimeEstimated) {
-							body.can_see_time_estimated = additionalFields.canSeeTimeEstimated as boolean;
+						if (additionalFields.can_see_time_estimated !== undefined) {
+							body.can_see_time_estimated = additionalFields.can_see_time_estimated as boolean;
 						}
 						responseData = await clickupApiRequest.call(
 							this,
@@ -927,14 +927,14 @@ export class ClickUp implements INodeType {
 						if (updateFields.username) {
 							body.username = updateFields.username as string;
 						}
-						if (updateFields.canEditTags) {
-							body.can_edit_tags = updateFields.canEditTags as boolean;
+						if (updateFields.can_edit_tags !== undefined) {
+							body.can_edit_tags = updateFields.can_edit_tags as boolean;
 						}
-						if (updateFields.canSeeTimeSpend) {
-							body.can_see_time_spend = updateFields.canSeeTimeSpend as boolean;
+						if (updateFields.can_see_time_spend !== undefined) {
+							body.can_see_time_spend = updateFields.can_see_time_spend as boolean;
 						}
-						if (updateFields.canSeeTimeEstimated) {
-							body.can_see_time_estimated = updateFields.canSeeTimeEstimated as boolean;
+						if (updateFields.can_see_time_estimated !== undefined) {
+							body.can_see_time_estimated = updateFields.can_see_time_estimated as boolean;
 						}
 						responseData = await clickupApiRequest.call(
 							this,
