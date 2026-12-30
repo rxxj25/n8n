@@ -2093,7 +2093,7 @@ export class Mailchimp implements INodeType {
 							qs.before_send_time = options.beforeSendTime as string;
 						}
 						if (options.excludeFields) {
-							qs.exclude_fields = (options.exclude_fields as string[]).join(',');
+							qs.exclude_fields = (options.excludeFields as string[]).join(',');
 						}
 						if (options.fields) {
 							qs.fields = (options.fields as string[]).join(',');
